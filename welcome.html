@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#06357a">
+<meta name="description" content="Mizanly (ميزانلي): تطبيق محاسبة بالقيد المزدوج يعمل على جوالك بدون إنترنت، وبياناتك مشفرة عندك. Double-entry accounting that runs offline on your phone.">
+<title>Mizanly ميزانلي | محاسبة في جيبك · Accounting in your pocket</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="welcome.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="welcome.html"><img src="icon-192.png" alt="" width="32" height="32"><span>Mizanly</span></a>
+  <button class="lang" id="lang" type="button">EN / عربي</button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="ar">
+    <h1>محاسبة كاملة في جيبك</h1>
+    <p class="lead">نظام محاسبة بالقيد المزدوج يعمل على جوالك <b>بدون إنترنت</b>، وبياناتك <b>مشفرة وتبقى عندك</b> فقط.</p>
+  </div>
+  <div class="en">
+    <h1>Complete accounting in your pocket</h1>
+    <p class="lead">A double-entry accounting system that runs on your phone <b>offline</b>, with your data <b>encrypted and kept only on your device</b>.</p>
+  </div>
+  <div class="cta">
+    <button class="btn primary" id="install" type="button"><span class="ar">ثبّت التطبيق</span><span class="en">Install the app</span></button>
+    <a class="btn ghost" href="./"><span class="ar">افتحه الآن في المتصفح</span><span class="en">Open in browser</span></a>
+  </div>
+  <p class="note ar" id="installed" hidden>✅ تم التثبيت. افتحه من الشاشة الرئيسية.</p>
+  <p class="note en" id="installed-en" hidden>✅ Installed. Open it from your home screen.</p>
+  <p class="note ar">مجاني خلال فترة الإطلاق الأولى (3 أشهر)، ثم باشتراك بسيط.</p>
+  <p class="note en">Free during the launch period (3 months), then a simple subscription.</p>
+</section>
+
+<section>
+  <h2><span class="ar">ماذا يقدم لك؟</span><span class="en">What you get</span></h2>
+  <div class="grid">
+    <article><h3><span class="ar">قيد مزدوج كامل</span><span class="en">Full double-entry</span></h3><p class="ar">دليل حسابات جاهز (107 حسابات)، وقيود يومية بصيغة «من ح/ … إلى ح/» مع حساب الضريبة تلقائياً.</p><p class="en">A ready chart of 107 accounts, and journal entries in Dr./Cr. form with automatic VAT.</p></article>
+    <article><h3><span class="ar">تقارير مالية</span><span class="en">Financial reports</span></h3><p class="ar">ميزان المراجعة، قائمة الدخل، المركز المالي، التدفقات النقدية، دفتر الأستاذ وكشف حساب العملاء والموردين.</p><p class="en">Trial balance, income statement, balance sheet, cash flows, ledger and customer/supplier statements.</p></article>
+    <article><h3><span class="ar">ضريبة القيمة المضافة</span><span class="en">VAT</span></h3><p class="ar">نسبة قابلة للتعديل، وتقرير يوضح ضريبة المبيعات والمشتريات وصافي المستحق.</p><p class="en">Adjustable rate, with a report of output VAT, input VAT and the net payable.</p></article>
+    <article><h3><span class="ar">المشاريع وأرباحها</span><span class="en">Projects &amp; profit</span></h3><p class="ar">اربط أي عملية بمشروع، وشاهد إيرادات وتكاليف وربح كل مشروع.</p><p class="en">Tag any transaction to a project and see its revenue, costs and profit.</p></article>
+    <article><h3><span class="ar">عربي وإنجليزي</span><span class="en">Arabic &amp; English</span></h3><p class="ar">بدّل اللغة بضغطة واحدة في أي وقت.</p><p class="en">Switch language with one tap, any time.</p></article>
+    <article><h3><span class="ar">تصدير وطباعة</span><span class="en">Export &amp; print</span></h3><p class="ar">صدّر أي تقرير إلى Excel (CSV) أو اطبعه / احفظه PDF.</p><p class="en">Export any report to Excel (CSV) or print / save as PDF.</p></article>
+  </div>
+</section>
+
+<section class="privacy">
+  <h2><span class="ar">خصوصيتك وأمانك</span><span class="en">Your privacy &amp; security</span></h2>
+  <ul class="ar">
+    <li>🔒 بياناتك <b>مشفرة (AES-256)</b> داخل جوالك، ولا تُرفع إلى أي سيرفر.</li>
+    <li>👤 لا حساب ولا تسجيل. تضع <b>كلمة مرور</b> واحدة تفتح بها التطبيق.</li>
+    <li>⏱️ <b>قفل تلقائي</b> بعد 5 دقائق بلا استخدام.</li>
+    <li>💾 نسخ احتياطي <b>مشفر</b> تنزّله وتحفظه أينما تشاء.</li>
+    <li>⚠️ إذا نسيت كلمة المرور فلا يمكن استرجاع البيانات، فاحفظ نسخة احتياطية بانتظام.</li>
+  </ul>
+  <ul class="en">
+    <li>🔒 Your data is <b>encrypted (AES-256)</b> on your phone and never uploaded to any server.</li>
+    <li>👤 No account or sign-up. You set one <b>password</b> to open the app.</li>
+    <li>⏱️ <b>Auto-lock</b> after 5 idle minutes.</li>
+    <li>💾 <b>Encrypted</b> backups you download and keep wherever you like.</li>
+    <li>⚠️ If you forget the password the data cannot be recovered, so keep regular backups.</li>
+  </ul>
+</section>
+
+<section id="install-steps">
+  <h2><span class="ar">كيف تثبّته؟</span><span class="en">How to install</span></h2>
+  <div class="grid two">
+    <article><h3>Android · Chrome</h3>
+      <ol class="ar"><li>افتح الرابط في <b>Chrome</b>.</li><li>اضغط <b>⋮</b> ثم <b>تثبيت التطبيق</b>.</li><li>افتح أيقونة <b>Mizanly</b> من الشاشة الرئيسية.</li></ol>
+      <ol class="en"><li>Open the link in <b>Chrome</b>.</li><li>Tap <b>⋮</b> then <b>Install app</b>.</li><li>Open the <b>Mizanly</b> icon from your home screen.</li></ol></article>
+    <article><h3>iPhone · Safari</h3>
+      <ol class="ar"><li>افتح الرابط في <b>Safari</b>.</li><li>اضغط زر المشاركة <b>⬆︎</b>.</li><li>اختر <b>إضافة إلى الشاشة الرئيسية</b>.</li></ol>
+      <ol class="en"><li>Open the link in <b>Safari</b>.</li><li>Tap the share button <b>⬆︎</b>.</li><li>Choose <b>Add to Home Screen</b>.</li></ol></article>
+  </div>
+</section>
+
+<section class="qr">
+  <h2><span class="ar">امسح الرمز لفتح التطبيق</span><span class="en">Scan to open the app</span></h2>
+  <img src="welcome-qr.svg" alt="QR code" width="220" height="220">
+  <p class="url" dir="ltr">https://waleedabdalla157-stack.github.io/mizanly/welcome.html</p>
+  <p class="note ar">شارك الرابط أو الرمز مع من تحب.</p>
+  <p class="note en">Share the link or code with anyone.</p>
+</section>
+</main>
+
+<footer>
+  <p class="ar">Mizanly ميزانلي · الإصدار 2.1 · بياناتك تبقى على جهازك. هذا البرنامج أداة مساعدة، ولا يغني عن مراجعة محاسب قانوني للإقرارات الرسمية.</p>
+  <p class="en">Mizanly · Version 2.1 · Your data stays on your device. This is a helper tool and does not replace a qualified accountant for official filings.</p>
+  <p class="links"><a href="privacy.html"><span class="ar">الخصوصية والشروط</span><span class="en">Privacy &amp; Terms</span></a></p>
+</footer>
+<script src="welcome.js"></script>
+</body>
+</html>
